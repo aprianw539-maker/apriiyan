@@ -1,0 +1,39 @@
+PRAKTIKUM 8 - CRUD BUKU
+
+ISI FOLDER
+- koneksi.php : koneksi PHP ke database
+- style.css   : tampilan halaman
+- index.php   : menampilkan daftar buku (Read)
+- tambah.php  : menambah buku (Create)
+- edit.php    : mengubah buku (Update)
+- hapus.php   : menghapus buku (Delete)
+- database.sql: membuat database dan contoh data
+
+LANGKAH MENJALANKAN
+1. Ekstrak folder crud-buku ke C:\xampp\htdocs\
+2. Buka XAMPP Control Panel, klik Start pada Apache dan MySQL.
+3. Buka http://localhost/phpmyadmin
+4. Pilih tab Import, pilih file database.sql, lalu klik Import/Go.
+   Alternatif: buka tab SQL dan jalankan seluruh isi database.sql.
+5. Buka VS Code > File > Open Folder > pilih C:\xampp\htdocs\crud-buku
+6. Buka browser ke:
+   http://localhost/crud-buku/
+
+KONEKSI DATABASE
+Pengaturan bawaan XAMPP di koneksi.php:
+Host     : localhost
+Database : crud_buku
+Username : root
+Password : kosong
+
+Jika MySQL kamu memakai password, ubah argumen ketiga pada new PDO() di koneksi.php.
+
+UJI COBA
+1. Pastikan daftar awal menampilkan Laskar Pelangi, Bumi Manusia, dan Filosofi Teras.
+2. Klik Tambah Buku, isi semua kolom, lalu Simpan.
+3. Klik Edit pada buku tersebut, ubah data, lalu Simpan Perubahan.
+4. Klik Hapus dan pilih OK untuk menghapus.
+5. Coba tekan F5 setelah menambah data: data tidak boleh bertambah dua kali.
+
+Catatan: Paket ini mengikuti Langkah 0-9 (CRUD utama) pada materi Praktikum 8.
+Fitur Lanjutan A (pencarian), B (pagination), dan C (kategori/JOIN) belum dimasukkan.
